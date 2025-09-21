@@ -28,5 +28,25 @@ Common data types include:
 - **Floats:** `float` (e.g., 10.5)
 - **Booleans:** `bool` (e.g., True, False)
 
-## Program Flowchart Placeholder
-[Insert Flowchart Diagram Here]
+## Control Flow: Conditional Statements
+Control flow statements are used to execute code blocks based on certain conditions.
+
+### If-Else Statements
+The `if` statement is used for conditional execution.
+```python
+x = 10
+if x > 5:
+    print("x is greater than 5")
+else:
+    print("x is not greater than 5")
+```
+
+## Program Flowchart Diagram
+```mermaid
+graph TD
+    A[Start] --> B{Is condition true?};
+    B -- Yes --> C[Execute if block];
+    B -- No --> D[Execute else block];
+    C --> E[End];
+    D --> E[End];
+```
